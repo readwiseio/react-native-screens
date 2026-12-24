@@ -29,6 +29,7 @@ import com.google.android.material.shape.CornerFamily
 import com.google.android.material.shape.MaterialShapeDrawable
 import com.google.android.material.shape.ShapeAppearanceModel
 import com.swmansion.rnscreens.bottomsheet.DimmingViewManager
+import com.swmansion.rnscreens.bottomsheet.FormSheetBehavior
 import com.swmansion.rnscreens.bottomsheet.SheetDelegate
 import com.swmansion.rnscreens.bottomsheet.usesFormSheetPresentation
 import com.swmansion.rnscreens.events.ScreenAnimationDelegate
@@ -346,7 +347,7 @@ class ScreenStackFragment :
         return animatorSet
     }
 
-    private fun createBottomSheetBehaviour(): BottomSheetBehavior<Screen> = BottomSheetBehavior<Screen>()
+    private fun createBottomSheetBehaviour(): BottomSheetBehavior<Screen> = FormSheetBehavior()
 
     private fun resolveBackgroundColor(screen: Screen): Int? {
         val screenColor =
